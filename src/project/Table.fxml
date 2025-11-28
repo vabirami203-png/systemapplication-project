@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="606.0" prefWidth="861.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="project.TableController">
+   <children>
+      <ImageView fitHeight="422.0" fitWidth="440.0" pickOnBounds="true">
+         <image>
+            <Image url="@../we2.jdbc.gif" />
+         </image>
+      </ImageView>
+      <TableView fx:id="tbview" layoutX="440.0" layoutY="2.0" prefHeight="598.0" prefWidth="422.0">
+        <columns>
+          <TableColumn fx:id="sno" prefWidth="111.20001220703125" text="S:NO:" />
+          <TableColumn fx:id="services" minWidth="4.79998779296875" prefWidth="310.4000244140625" text=" WEDDING SERVICES" />
+        </columns>
+      </TableView>
+      <Label fx:id="labst1" layoutX="116.0" layoutY="436.0" text="We Are Accepted The Customisation Also">
+         <font>
+            <Font name="System Italic" size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="labst3" layoutX="116.0" layoutY="493.0" text=" We Provided Destinational Wedding">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="labst2" layoutX="211.0" layoutY="458.0" text="&amp;">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="labbook" layoutX="318.0" layoutY="557.0" onMouseClicked="#clickbooking" stylesheets="@Style2.css" text="Book Now....." textFill="#5ad951">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

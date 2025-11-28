@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="555.0" prefWidth="832.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="project.BdaytableController">
+   <children>
+      <ImageView fitHeight="430.0" fitWidth="503.0" pickOnBounds="true">
+         <image>
+            <Image url="@../bdayim.jdbc.gif" />
+         </image>
+      </ImageView>
+      <TableView fx:id="tbview" layoutX="505.0" layoutY="-6.0" prefHeight="430.0" prefWidth="322.0">
+        <columns>
+          <TableColumn fx:id="sno" prefWidth="75.0" text="S:NO:" />
+          <TableColumn fx:id="bdayser" prefWidth="246.39999999999998" text="BIRTHDAY SERVICES" />
+        </columns>
+      </TableView>
+      <Label fx:id="labs1" layoutX="252.0" layoutY="460.0" text="Celebrating A Memorable  Birthday With US....." textFill="#f772fa" />
+      <Label fx:id="labs2" layoutX="252.0" layoutY="478.0" text="Suprising Your Loveable One" textFill="#ef55fa" />
+      <Label fx:id="labs3" layoutX="262.0" layoutY="496.0" text="Stole Their Heart" textFill="#df47e1" />
+      <Label fx:id="book" layoutX="555.0" layoutY="498.0" onMouseClicked="#clickbooking" stylesheets="@Style2.css" text="Book Now..." textFill="#48e0ae">
+         <font>
+            <Font size="21.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

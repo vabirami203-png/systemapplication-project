@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="631.0" prefWidth="752.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="project.HomepageController">
+   <children>
+      <ImageView fitHeight="645.0" fitWidth="781.0" layoutX="-15.0" layoutY="-7.0" pickOnBounds="true">
+         <image>
+            <Image url="@../wel2.jdbc.gif" />
+         </image>
+      </ImageView>
+      <Label fx:id="labwel" layoutX="288.0" layoutY="123.0" text=" YALI EVENT'S" textFill="#9962a6">
+         <font>
+            <Font name="System Bold Italic" size="22.0" />
+         </font>
+      </Label>
+      <Label fx:id="laby" layoutX="230.0" layoutY="104.0" text="Y" textFill="#c654e8">
+         <font>
+            <Font name="System Bold Italic" size="54.0" />
+         </font>
+      </Label>
+      <Label fx:id="labe" layoutX="252.0" layoutY="123.0" prefHeight="38.0" prefWidth="9.0" text="E" textFill="#7b2b94">
+         <font>
+            <Font name="System Bold Italic" size="43.0" />
+         </font>
+      </Label>
+      <Label fx:id="ladus" layoutX="325.0" layoutY="155.0" text="Make Your  Destinational Event With Us....." textFill="#5d3bd7">
+         <font>
+            <Font name="System Italic" size="12.0" />
+         </font>
+      </Label>
+      <Label fx:id="log" layoutX="496.0" layoutY="569.0" onMouseClicked="#clicklogin" text="GO TO LOGIN PAGE" textFill="#b2ed6d">
+         <font>
+            <Font name="System Italic" size="21.0" />
+         </font>
+      </Label>
+      <Label fx:id="labcon" layoutX="20.0" layoutY="429.0" text="Contact Details.." textFill="#46e36f">
+         <font>
+            <Font name="System Bold" size="21.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="32.0" fitWidth="23.0" layoutX="32.0" layoutY="495.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../conlogo.jdbc.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="32.0" fitWidth="23.0" layoutX="32.0" layoutY="546.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../maillogo.jdbc.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="32.0" fitWidth="23.0" layoutX="32.0" layoutY="600.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../homelogo.jdbc.jpg" />
+         </image>
+      </ImageView>
+      <Label fx:id="labnum" layoutX="69.0" layoutY="498.0" text="9686805920" textFill="#50ea6c" />
+      <Label fx:id="labemail" layoutX="67.0" layoutY="548.0" text="Yalievents23@gmail.com" textFill="#50ea6c">
+         <font>
+            <Font size="17.0" />
+         </font></Label>
+      <Label fx:id="labad1" layoutX="67.0" layoutY="591.0" text="33,Agraharam Rd,ramanathapuram" textFill="#50ea6c">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font></Label>
+      <Label fx:id="labad2" layoutX="84.0" layoutY="607.0" prefHeight="18.0" prefWidth="98.0" text="Tamilnadu 623501" textFill="#50ea6c">
+         <font>
+            <Font name="System Bold Italic" size="11.0" />
+         </font></Label>
+   </children>
+</AnchorPane>

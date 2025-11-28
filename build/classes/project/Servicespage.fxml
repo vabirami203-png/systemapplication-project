@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="620.0" prefWidth="842.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="project.ServicespageController">
+   <children>
+      <ImageView fitHeight="634.0" fitWidth="842.0" layoutY="-7.0" pickOnBounds="true">
+         <image>
+            <Image url="@../ser.jdbc.jpg" />
+         </image>
+      </ImageView>
+      <Label fx:id="labservices" layoutX="288.0" layoutY="222.0" text="Select Event">
+         <font>
+            <Font name="System Bold" size="23.0" />
+         </font>
+      </Label>
+      <CheckBox fx:id="wed" layoutX="314.0" layoutY="282.0" mnemonicParsing="false" onAction="#clickwedding" text="Wedding ">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </CheckBox>
+      <CheckBox fx:id="bday" layoutX="316.0" layoutY="322.0" mnemonicParsing="false" onAction="#clickbday" text="Birthday Party">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </CheckBox>
+      <CheckBox fx:id="off" layoutX="316.0" layoutY="357.0" mnemonicParsing="false" onAction="#clickoffice" text="Office Party">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </CheckBox>
+      <CheckBox fx:id="clg" layoutX="316.0" layoutY="398.0" mnemonicParsing="false" onAction="#clickclg" text="College Events">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </CheckBox>
+   </children>
+</AnchorPane>
